@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    /* Fuente redonda y grande por defecto */
+    font-family: 'Fredoka', sans-serif; 
+    background-color: #fff0f5; /* Fondo rosa lavanda muy suave */
+    color: #5d4037;
+    font-size: 1.2rem; /* Letras más grandes en toda la web */
+    line-height: 1.6;
+}
+
+/* Encabezado llamativo */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: #ffffff;
+    border-bottom: 5px solid #ffc1cc; /* Borde grueso y pastel */
+}
+
+.logo {
+    font-size: 2.5rem; /* ¡Logo gigante! */
+    font-weight: 700;
+    color: #ff85a1;
+    text-shadow: 2px 2px #ffe4e1;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ff85a1;
+    margin-left: 25px;
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ffdae0;
+    transform: scale(1.1);
+}
+
+/* Sección Hero (Principal) */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: radial-gradient(circle, #ffffff 0%, #ffe4e1 100%);
+}
+
+.hero h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 4rem; /* Título super grande */
+    color: #ff6f91;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 0px #fff; /* Efecto sticker */
+}
+
+.hero p {
+    font-size: 1.8rem;
+    color: #88746a;
+    margin-bottom: 40px;
+}
+
+/* Botón "Gordito" */
+.btn-ordenar {
+    background-color: #ff85a1;
+    color: white;
+    border: 4px solid #ffb6c1; /* Borde doble efecto */
+    padding: 20px 45px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    border-radius: 100px;
+    cursor: pointer;
+    box-shadow: 0 8px 0px #ffb6c1; /* Sombra sólida tipo dibujo animado */
+    transition: all 0.2s;
+}
+
+.btn-ordenar:hover {
+    transform: translateY(4px); /* Se hunde al clickear */
+    box-shadow: 0 4px 0px #ffb6c1;
+    background-color: #ff9fb5;
+}
+
+/* Tarjetas del Menú */
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border: 6px solid #ffdeeb;
+    border-radius: 40px; /* Muy redondeado */
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 10px 10px 0px #ffdeeb; /* Sombra rígida Kawaii */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05) rotate(2deg); /* Un pequeño giro divertido */
+    border-color: #ffb6c1;
+}
+
+.emoji {
+    font-size: 5rem; /* Emojis gigantes */
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.8rem;
+    color: #ff85a1;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 1.3rem;
+    color: #a68b81;
+}
+
+/* Añadir burbujas de fondo (Opcional) */
+body::before {
+    content: "☁️";
+    position: fixed;
+    top: 10%;
+    left: 5%;
+    font-size: 3rem;
+    opacity: 0.2;
+    z-index: -1;
+}
